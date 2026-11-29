@@ -812,6 +812,7 @@ if(document.readyState!=='loading')init();else document.addEventListener('DOMCon
   <h1 class="tvr-h1"><img class="tvr-rope" src="/assets/velvet-rope.png" alt="The Velvet Rope" width="620" height="416"></h1>
   <div class="tvr-eye">Expériences privées et d&#x27;exception à Granada</div>
   <p class="hero-sub">Parmi ces expériences d&#x27;exception, découvrez des propositions nouvelles et remarquables qui offrent un lien authentique et paisible avec Granada et Andalousie — une villa privée, une dégustation exclusive, les grands sites sans la foule, votre propre guide privé, un déjeuner au chai avec le vigneron.</p>
+  <div class="tins-hero"><a class="tins-link js-tins on-dark" href="https://www.squaremouth.com/?aid=24301-12818" data-sqm="https://www.squaremouth.com/?aid=24301-12818" data-hey="" data-nonus="Comparez les offres sur Heymondo" target="_blank" rel="sponsored noopener"><span class="tins-link-eye">Assurance voyage</span><span class="tins-link-h">Assurez votre voyage avant de partir</span></a></div>
   <div class="tvr-rule"></div>
 </div></div>
 <div class="wrap" style="margin-top:26px">
@@ -848,6 +849,7 @@ sel.addEventListener('change',function(){
  arr.forEach(function(c){grid.appendChild(c);});
 });
 })();</script>
+<script>(function(){var els=document.querySelectorAll('.js-tins');if(!els.length)return;var anyHey=false;els.forEach(function(e){if(e.getAttribute('data-hey'))anyHey=true;});if(!anyHey)return;try{fetch('https://api.country.is/',{cache:'force-cache'}).then(function(r){return r.json();}).then(function(j){if(!(j&&j.country&&j.country!=='US'))return;els.forEach(function(e){var hey=e.getAttribute('data-hey');if(!hey)return;var a=e.matches('a')?e:e.querySelector('a.tins-cta,a');if(a)a.setAttribute('href',hey);var sub=e.querySelector('.tins-sub'),ns=e.getAttribute('data-nonus');if(sub&&ns)sub.textContent=ns;});}).catch(function(){});}catch(e){}})();</script>
 <footer><div class="wrap">
   <div class="fnav">
     <a href="/fr/about/">À propos</a><a href="/fr/contact/">Contact</a><a href="/fr/guides/">Guides incontournables</a><a href="/fr/travel-insurance/">Assurance voyage</a><a href="/fr/privacy/">Confidentialité</a><a href="/press/fr/">Presse</a><a href="/advertise/?lang=fr">Annoncer</a>

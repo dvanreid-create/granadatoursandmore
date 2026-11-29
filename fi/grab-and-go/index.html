@@ -813,6 +813,7 @@ if(document.readyState!=='loading')init();else document.addEventListener('DOMCon
   <div class="hpower">Valmiit retket — varaa ja mene</div>
   <p class="hero-sub">Granada ja rannikko: yhdistelmäpaketit eri tunnelmiin, valmiina.</p>
   <p class="hero-sub" style="font-weight:600;opacity:.95">Nappaa niin monta comboa kuin haluat — jokainen päätyy kohtaan ”Your Grabs”, jossa voit poistaa minkä tahansa aktiviteetin klikkaamalla ×:ää ja varata loput. Ostat juuri sen, mitä haluat.</p>
+  <div class="tins-hero"><a class="tins-link js-tins on-dark" href="https://www.squaremouth.com/?aid=24301-12818" data-sqm="https://www.squaremouth.com/?aid=24301-12818" data-hey="" data-nonus="Vertaa vakuutuksia Heymondossa" target="_blank" rel="sponsored noopener"><span class="tins-link-eye">Matkavakuutus</span><span class="tins-link-h">Vakuuta matkasi ennen lähtöä</span></a></div>
 </div></div>
 <div class="wrap" style="margin-top:26px">
   <div class="pbar pbar-gng" data-grid="gnggrid" data-count="gnggrid-count"><button class="pbtn on" data-k="all">Kaikki <b>9</b></button><button class="pbtn" data-k="food">Ruoka &amp; viini <b>1</b></button><button class="pbtn" data-k="night">Ilta <b>1</b></button></div><div class="pcount" id="gnggrid-count" data-tpl="Näytetään {n}/{t}">Näytetään 9/9</div>
@@ -855,6 +856,7 @@ function wire(bar){var grid=document.getElementById(bar.getAttribute('data-grid'
  render();
 })();
 </script>
+<script>(function(){var els=document.querySelectorAll('.js-tins');if(!els.length)return;var anyHey=false;els.forEach(function(e){if(e.getAttribute('data-hey'))anyHey=true;});if(!anyHey)return;try{fetch('https://api.country.is/',{cache:'force-cache'}).then(function(r){return r.json();}).then(function(j){if(!(j&&j.country&&j.country!=='US'))return;els.forEach(function(e){var hey=e.getAttribute('data-hey');if(!hey)return;var a=e.matches('a')?e:e.querySelector('a.tins-cta,a');if(a)a.setAttribute('href',hey);var sub=e.querySelector('.tins-sub'),ns=e.getAttribute('data-nonus');if(sub&&ns)sub.textContent=ns;});}).catch(function(){});}catch(e){}})();</script>
 <footer><div class="wrap">
   <div class="fnav">
     <a href="/fi/about/">Tietoa</a><a href="/fi/contact/">Yhteystiedot</a><a href="/fi/guides/">Välttämättömät oppaat</a><a href="/fi/travel-insurance/">Matkavakuutus</a><a href="/fi/privacy/">Tietosuoja</a><a href="/press/fi/">Lehdistö</a><a href="/advertise/?lang=fi">Mainosta</a>

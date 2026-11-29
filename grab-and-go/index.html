@@ -813,6 +813,7 @@ if(document.readyState!=='loading')init();else document.addEventListener('DOMCon
   <div class="hpower">Ready-made days out, priced to just book and go</div>
   <p class="hero-sub">Granada and the coast, combo packages to fit different moods, off the shelf.</p>
   <p class="hero-sub" style="font-weight:600;opacity:.95">Grab as many combos as you like — each lands in “Your Grabs,” where you can remove any activity by clicking the × and booking the rest. You buy exactly what you want.</p>
+  <div class="tins-hero"><a class="tins-link js-tins on-dark" href="https://www.squaremouth.com/?aid=24301-12818" data-sqm="https://www.squaremouth.com/?aid=24301-12818" data-hey="" data-nonus="Compare plans on Heymondo" target="_blank" rel="sponsored noopener"><span class="tins-link-eye">Travel insurance</span><span class="tins-link-h">Insure your trip before you go</span></a></div>
 </div></div>
 <div class="wrap" style="margin-top:26px">
   <div class="pbar pbar-gng" data-grid="gnggrid" data-count="gnggrid-count"><button class="pbtn on" data-k="all">All <b>9</b></button><button class="pbtn" data-k="food">Food &amp; Wine <b>1</b></button><button class="pbtn" data-k="night">After Dark <b>1</b></button></div><div class="pcount" id="gnggrid-count" data-tpl="Showing {n} of {t}">Showing 9 of 9</div>
@@ -855,6 +856,7 @@ function wire(bar){var grid=document.getElementById(bar.getAttribute('data-grid'
  render();
 })();
 </script>
+<script>(function(){var els=document.querySelectorAll('.js-tins');if(!els.length)return;var anyHey=false;els.forEach(function(e){if(e.getAttribute('data-hey'))anyHey=true;});if(!anyHey)return;try{fetch('https://api.country.is/',{cache:'force-cache'}).then(function(r){return r.json();}).then(function(j){if(!(j&&j.country&&j.country!=='US'))return;els.forEach(function(e){var hey=e.getAttribute('data-hey');if(!hey)return;var a=e.matches('a')?e:e.querySelector('a.tins-cta,a');if(a)a.setAttribute('href',hey);var sub=e.querySelector('.tins-sub'),ns=e.getAttribute('data-nonus');if(sub&&ns)sub.textContent=ns;});}).catch(function(){});}catch(e){}})();</script>
 <footer><div class="wrap">
   <div class="fnav">
     <a href="/about/">About</a><a href="/contact/">Contact</a><a href="/guides/">Essential Guides</a><a href="/travel-insurance/">Travel insurance</a><a href="/privacy/">Privacy Policy</a><a href="/press/">Press</a><a href="/advertise/?lang=en">Advertise</a>
