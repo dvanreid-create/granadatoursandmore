@@ -181,13 +181,15 @@ if(document.readyState!=='loading')init();else document.addEventListener('DOMCon
   .fallbtn:hover{transform:translateY(-1px);box-shadow:0 11px 26px rgba(0,0,0,.24)}
   .falltrust{margin-top:12px;color:#ffe9d2;font-size:12.5px;line-height:1.4;text-shadow:0 1px 8px rgba(0,0,0,.55)}
   .fallhero-tag{font-family:'Anton','Arial Narrow',sans-serif;font-weight:400;font-size:30px;line-height:1.22;letter-spacing:.5px;color:#fff;max-width:920px;margin:0;text-shadow:0 2px 16px rgba(0,0,0,.6)}
-  .fh-imgs{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;z-index:0}
-  .fh-l{position:absolute;inset:0;background-size:cover;background-position:center center;background-repeat:no-repeat;opacity:0;transition:opacity .5s}
+  /* Size the image band to the viewport so TI bar + header + hero + caption fit above the fold (no scroll).
+     285px ~= the travel-insurance bar + masthead + nav + the caption strip below. Capped at 1040 wide. */
+  .fh-imgs{position:relative;width:100%;max-width:1180px;margin:0 auto;aspect-ratio:16/9;max-height:calc(100svh - 285px);overflow:hidden;z-index:0}
+  .fh-l{position:absolute;inset:0;background-size:cover;background-position:center 22%;background-repeat:no-repeat;opacity:0;transition:opacity .5s}
   .fh-l.on{opacity:1}
   /* Per-slide hero caption — Madrid T&M style: tour title + one-line blurb + Book pill (DLR 2026-11-28) */
   /* Caption strip on the cream band BELOW the image. Title (line 1, left) + From-price & Book (inline,
      top-right); blurb (line 2). Both title and blurb stay on ONE line each (no wrap; ellipsis if long). */
-  .fh-cap{display:none;max-width:1180px;margin:0 auto;padding:14px 10px 16px;background:var(--cream)}
+  .fh-cap{display:none;max-width:1180px;margin:0 auto;padding:14px 22px 16px;background:var(--cream)}
   .fh-cap.show{display:block}
   .fh-cap::before{display:none}
   .fh-cap-row{display:flex;justify-content:space-between;align-items:center;gap:30px;margin:0 0 2px}
@@ -901,7 +903,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')hide();});
   <div class="hpower">Drivs av Orbitz</div>
   <p class="hero-sub">Loja är ett av de mest populära ställena att bo på i Granada-området. Gå direkt till de lägsta sista minuten-rumspriserna i Loja för de närmaste nätterna – live-tillgänglighet, sorterad billigast först och uppdaterad dagligen.</p>
   <p class="hero-sub"><strong>Populära områden:</strong> Centro · Alcazaba · Los Infiernos de Loja · Riofrío</p>
-  <a class="hsearch" href="https://www.anrdoezrs.net/links/101869813/type/dlg/sid/lastmin-loja/https://www.orbitz.com/Hotel-Search?destination=Loja%2C%20Spain&amp;startDate=2026-12-28&amp;endDate=2026-12-30&amp;adults=2&amp;sort=PRICE_LOW_TO_HIGH" target="_blank" rel="sponsored noopener">🔎 Sista minuten i Loja →</a>
+  <a class="hsearch" href="https://www.anrdoezrs.net/links/101869813/type/dlg/sid/lastmin-loja/https://www.orbitz.com/Hotel-Search?destination=Loja%2C%20Spain&amp;startDate=2026-12-29&amp;endDate=2026-12-31&amp;adults=2&amp;sort=PRICE_LOW_TO_HIGH" target="_blank" rel="sponsored noopener">🔎 Sista minuten i Loja →</a>
 </div></div>
 <div class="wrap">
   <h2 style="margin:26px 0 14px" class="disp">Sista minuten i andra orter</h2>
